@@ -430,6 +430,8 @@ export type GlobalProgram = {
   label: string
   name: string
   when: string
+  venue?: string
+  address?: string
   description: string
   status: 'coming-soon' | 'ongoing'
   startDate?: string
@@ -450,12 +452,15 @@ export const GLOBAL_PROGRAMS: GlobalProgram[] = [
     image: null,
   },
   {
-    id: 'monthly-vigil',
-    label: 'Global Program · Monthly',
-    name: 'Monthly Vigil',
-    when: 'Every second Friday · 11:00 PM – 1:00 AM (ET)',
-    description: 'Once a month, MFM branches worldwide keep watch in prayer through the night. Join us every second Friday of the month as we stand in the gap for our families, our church, and the nations.',
-    status: 'ongoing',
+    id: 'command-the-year-2027',
+    label: 'Global Program · Coming Soon',
+    name: 'COMMAND THE YEAR 2027 WITH THE GENERAL OVERSEER!',
+    when: 'Saturday, January 16 – Sunday, January 17, 2027.',
+    venue: 'MFM Prayer City America',
+    address: '10,000 Kleckley Drive, Houston, Texas, TX 77075, USA.',
+    description: 'Begin the new year in the presence of God with the General Overseer of MFM worldwide. Join believers from MFM branches across America at Prayer City as we take charge of 2027 through prayer and the Word.',
+    status: 'coming-soon',
+    startDate: 'Jan 16',
     link: null,
     image: null,
   },

@@ -8,7 +8,7 @@ import styles from './page.module.css'
 
 export const metadata: Metadata = {
   title: `Global Programs — ${CHURCH.shortName}`,
-  description: `Join MFM branches worldwide for ${GLOBAL_PROGRAMS.map(p => p.name).join(' and the ')}.`,
+  description: `Join MFM branches worldwide for ${GLOBAL_PROGRAMS.map(p => p.name).join(' and ')}`.replace(/([^.!?])$/, '$1.'),
   alternates: { canonical: '/global-programs' },
 }
 
@@ -58,6 +58,21 @@ export default function GlobalProgramsPage() {
                   <span className={styles.programLabel}>{program.label}</span>
                   <h2 className={styles.programName}>{program.name}</h2>
                   <p className={styles.programWhen}>{program.when}</p>
+                  {program.venue && (
+                    <div className={styles.programVenue}>
+                      <span className={styles.programVenueName}>{program.venue}</span>
+                      {program.address && (
+                        <a
+                          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${program.venue}, ${program.address}`)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={styles.programAddress}
+                        >
+                          {program.address}
+                        </a>
+                      )}
+                    </div>
+                  )}
                   <div className={styles.programDivider} />
                   <p className={styles.programDesc}>{program.description}</p>
 
