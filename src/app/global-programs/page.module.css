@@ -121,9 +121,9 @@
 }
 .programImageWrap {
   position: relative;
-  flex: 0 0 220px;
-  width: 220px;
-  aspect-ratio: 3 / 4.3;
+  flex: 0 0 300px;
+  width: 300px;
+  aspect-ratio: 1096 / 1280;
   border-radius: 4px;
   overflow: hidden;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
@@ -317,6 +317,6 @@
   .cta         { padding: 36px 20px; }
   .programCard { padding: 28px 20px; }
   .programCardWithImage { flex-direction: column; align-items: center; gap: 24px; }
-  .programImageWrap,
+  .programImageWrap     { flex: none; width: 100%; max-width: 360px; }
   .comingSoon           { flex: none; width: 160px; }
 }

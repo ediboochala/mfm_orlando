@@ -101,7 +101,7 @@ export default function GlobalProgramsPage() {
                       src={program.image}
                       alt={program.name}
                       fill
-                      sizes="(max-width: 700px) 100vw, 320px"
+                      sizes="(max-width: 700px) 100vw, 300px"
                       style={{ objectFit: 'contain' }}
                     />
                   </div>

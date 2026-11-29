@@ -462,7 +462,7 @@ export const GLOBAL_PROGRAMS: GlobalProgram[] = [
     status: 'coming-soon',
     startDate: 'Jan 16',
     link: null,
-    image: null,
+    image: '/command-the-year-2027-flyer.png',
   },
 ]
 
