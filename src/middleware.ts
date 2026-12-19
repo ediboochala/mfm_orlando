@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from 'next/server'
 // ─── MAINTENANCE MODE ────────────────────────────────────────────────
 // While true, every page on the site shows the maintenance notice.
 // To reopen the website, set this to false and redeploy.
-const MAINTENANCE_MODE = true
+const MAINTENANCE_MODE = false
 // ─────────────────────────────────────────────────────────────────────
 
 const html = `<!DOCTYPE html>
